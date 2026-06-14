@@ -1,0 +1,36 @@
+.mypy_cache
+.venv*
+.activate
+__pycache__
+*.egg-info
+
+.DS_Store
+node_modules
+build
+dist
+statics
+
+# local env files
+.env*
+
+# Log files
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Editor directories and files
+.idea
+# https://github.com/tailwindlabs/tailwindcss/discussions/5258
+# .vscode 
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# Validation files
+*-actual.*
+
+# OpenAPI
+generated
